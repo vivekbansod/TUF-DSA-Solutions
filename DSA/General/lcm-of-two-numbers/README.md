@@ -1,4 +1,4 @@
-# [792. LCM of two numbers](https://takeuforward.org/practice/dsa/lcm-of-two-numbers?subject=maths-number-theory)
+# [792. LCM of two numbers](https://takeuforward.org/practice/dsa/lcm-of-two-numbers)
 
 ![Difficulty: Unspecified](https://img.shields.io/badge/Difficulty-Unspecified-6b7280?style=for-the-badge)
 
