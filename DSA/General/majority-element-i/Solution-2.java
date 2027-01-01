@@ -10,6 +10,8 @@ class Solution {
 
 
                 if(count ==0){
+//only assigning bala why are you increasing count 
+//count increase when we find its occurance 
 
                     mcandidate = num;
                     // count++;
