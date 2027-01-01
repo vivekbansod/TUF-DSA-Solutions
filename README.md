@@ -21,7 +21,7 @@
 | 0003 | [690. Divisors of a Number](./DSA/General/divisors-of-a-number) | [Solution-2](./DSA/General/divisors-of-a-number/Solution-2.java) | ⚪ Unspecified | `General` | `2026-12-31` |
 | 0004 | [908. Factorial of a given number](./DSA/General/factorial-of-a-given-number-i) | [JAVA](./DSA/General/factorial-of-a-given-number-i/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
 | 0005 | [693. GCD of Two Numbers](./DSA/General/gcd-of-two-numbers) | [BruteForce](./DSA/General/gcd-of-two-numbers/BruteForce.java) [Euclidean-modulo](./DSA/General/gcd-of-two-numbers/Euclidean-modulo.java) | ⚪ Unspecified | `General` | `2027-01-01` |
-| 0006 | [Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [JAVA](./DSA/General/kadane's-algorithm/solution.java) | ⚪ Unspecified | `General` | `2027-01-01` |
+| 0006 | [Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [JAVA](./DSA/General/kadane's-algorithm/solution.java) [Solution-3](./DSA/General/kadane's-algorithm/Solution-3.java) | ⚪ Unspecified | `General` | `2027-01-01` |
 | 0007 | [792. LCM of two numbers](./DSA/General/lcm-of-two-numbers) | [Solution-2](./DSA/General/lcm-of-two-numbers/Solution-2.java) [JAVA](./DSA/General/lcm-of-two-numbers/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
 | 0008 | [Majority Element-I](./DSA/General/majority-element-i) | [Solution-2](./DSA/General/majority-element-i/Solution-2.java) [Solution-3](./DSA/General/majority-element-i/Solution-3.java) [JAVA](./DSA/General/majority-element-i/solution.java) | ⚪ Unspecified | `General` | `2027-01-01` |
 | 0009 | [Majority Element-II](./DSA/General/majority-element-ii) | [JAVA](./DSA/General/majority-element-ii/solution.java) | ⚪ Unspecified | `General` | `2027-01-01` |
