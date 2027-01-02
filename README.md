@@ -6,28 +6,29 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **12** | 0 | 12 | 0 | `2027-01-01` |
+| **13** | 0 | 13 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (12)
+### DSA (13)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [745. Check for Perfect Number](./DSA/General/check-for-perfect-number) | [JAVA](./DSA/General/check-for-perfect-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
 | 0002 | [937. Check if the Number is Armstrong](./DSA/General/check-if-the-number-if-armstrong) | [JAVA](./DSA/General/check-if-the-number-if-armstrong/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
-| 0003 | [690. Divisors of a Number](./DSA/General/divisors-of-a-number) | [Solution-2](./DSA/General/divisors-of-a-number/Solution-2.java) | ⚪ Unspecified | `General` | `2026-12-31` |
-| 0004 | [908. Factorial of a given number](./DSA/General/factorial-of-a-given-number-i) | [JAVA](./DSA/General/factorial-of-a-given-number-i/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
-| 0005 | [693. GCD of Two Numbers](./DSA/General/gcd-of-two-numbers) | [BruteForce](./DSA/General/gcd-of-two-numbers/BruteForce.java) [Euclidean-modulo](./DSA/General/gcd-of-two-numbers/Euclidean-modulo.java) | ⚪ Unspecified | `General` | `2027-01-01` |
-| 0006 | [Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [Solution-3](./DSA/General/kadane's-algorithm/Solution-3.java) [JAVA](./DSA/General/kadane's-algorithm/solution.java) | ⚪ Unspecified | `General` | `2027-01-01` |
-| 0007 | [792. LCM of two numbers](./DSA/General/lcm-of-two-numbers) | [Solution-2](./DSA/General/lcm-of-two-numbers/Solution-2.java) [JAVA](./DSA/General/lcm-of-two-numbers/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
-| 0008 | [Majority Element-I](./DSA/General/majority-element-i) | [Solution-2](./DSA/General/majority-element-i/Solution-2.java) [Solution-3](./DSA/General/majority-element-i/Solution-3.java) [JAVA](./DSA/General/majority-element-i/solution.java) | ⚪ Unspecified | `General` | `2027-01-01` |
-| 0009 | [Majority Element-II](./DSA/General/majority-element-ii) | [JAVA](./DSA/General/majority-element-ii/solution.java) | ⚪ Unspecified | `General` | `2027-01-01` |
-| 0010 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [JAVA](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.java) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
-| 0011 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [JAVA](./DSA/Strings/palindrome-number/solution.java) | ⚪ Unspecified | `Strings` | `2026-12-31` |
-| 0012 | [101. Reverse a number](./DSA/General/reverse-a-number) | [JAVA](./DSA/General/reverse-a-number/solution.java) | 🟡 Medium | `General` | `2026-12-31` |
+| 0003 | [790. Count of Prime Numbers till N](./DSA/General/count-of-prime-numbers-till-n) | [JAVA](./DSA/General/count-of-prime-numbers-till-n/solution.java) | ⚪ Unspecified | `General` | `2027-01-02` |
+| 0004 | [690. Divisors of a Number](./DSA/General/divisors-of-a-number) | [Solution-2](./DSA/General/divisors-of-a-number/Solution-2.java) | ⚪ Unspecified | `General` | `2026-12-31` |
+| 0005 | [908. Factorial of a given number](./DSA/General/factorial-of-a-given-number-i) | [JAVA](./DSA/General/factorial-of-a-given-number-i/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
+| 0006 | [693. GCD of Two Numbers](./DSA/General/gcd-of-two-numbers) | [BruteForce](./DSA/General/gcd-of-two-numbers/BruteForce.java) [Euclidean-modulo](./DSA/General/gcd-of-two-numbers/Euclidean-modulo.java) | ⚪ Unspecified | `General` | `2027-01-01` |
+| 0007 | [Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [Solution-3](./DSA/General/kadane's-algorithm/Solution-3.java) [JAVA](./DSA/General/kadane's-algorithm/solution.java) | ⚪ Unspecified | `General` | `2027-01-01` |
+| 0008 | [792. LCM of two numbers](./DSA/General/lcm-of-two-numbers) | [Solution-2](./DSA/General/lcm-of-two-numbers/Solution-2.java) [JAVA](./DSA/General/lcm-of-two-numbers/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
+| 0009 | [Majority Element-I](./DSA/General/majority-element-i) | [Solution-2](./DSA/General/majority-element-i/Solution-2.java) [Solution-3](./DSA/General/majority-element-i/Solution-3.java) [JAVA](./DSA/General/majority-element-i/solution.java) | ⚪ Unspecified | `General` | `2027-01-01` |
+| 0010 | [Majority Element-II](./DSA/General/majority-element-ii) | [JAVA](./DSA/General/majority-element-ii/solution.java) | ⚪ Unspecified | `General` | `2027-01-01` |
+| 0011 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [JAVA](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.java) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0012 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [JAVA](./DSA/Strings/palindrome-number/solution.java) | ⚪ Unspecified | `Strings` | `2026-12-31` |
+| 0013 | [101. Reverse a number](./DSA/General/reverse-a-number) | [JAVA](./DSA/General/reverse-a-number/solution.java) | 🟡 Medium | `General` | `2026-12-31` |
 
 ---
 
